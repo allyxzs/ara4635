@@ -1,0 +1,33 @@
+{
+ "n": 4635,
+ "name": "Basic Electronics Planner",
+ "function": "Local basic electronics planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ff6e6e",
+ "layout": "orbit",
+ "port": 46350,
+ "defaults": [
+  34.0,
+  8.5,
+  1.0,
+  8.0
+ ],
+ "result": [
+  25.5,
+  3.19,
+  16.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned electronics lessons",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M16 60 h22 l8 -24 14 48 10 -24 h34\" fill=\"none\" stroke=\"#ff6e6e\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"60\" r=\"5\" fill=\"#ff6e6e\"/><circle cx=\"104\" cy=\"60\" r=\"5\" fill=\"#ff6e6e\"/></svg>"
+}
